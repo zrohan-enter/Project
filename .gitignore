@@ -1,0 +1,22 @@
+# Ignore all LaTeX source files
+*.tex
+*.aux
+*.log
+*.toc
+*.out
+*.bbl
+*.blg
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Ignore temporary files
+*.tmp
+*.backup
+*.bak
+*.swp
+
+# Do NOT ignore PDF output
+!*.pdf

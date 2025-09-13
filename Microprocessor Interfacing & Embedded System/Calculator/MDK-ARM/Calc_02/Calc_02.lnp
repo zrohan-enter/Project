@@ -1,0 +1,24 @@
+--cpu Cortex-M3
+"calc_02\startup_stm32f103xb.o"
+"calc_02\fonts.o"
+"calc_02\ssd1306.o"
+"calc_02\main.o"
+"calc_02\stm32f1xx_it.o"
+"calc_02\stm32f1xx_hal_msp.o"
+"calc_02\stm32f1xx_hal_gpio_ex.o"
+"calc_02\stm32f1xx_hal_i2c.o"
+"calc_02\stm32f1xx_hal.o"
+"calc_02\stm32f1xx_hal_rcc.o"
+"calc_02\stm32f1xx_hal_rcc_ex.o"
+"calc_02\stm32f1xx_hal_gpio.o"
+"calc_02\stm32f1xx_hal_dma.o"
+"calc_02\stm32f1xx_hal_cortex.o"
+"calc_02\stm32f1xx_hal_pwr.o"
+"calc_02\stm32f1xx_hal_flash.o"
+"calc_02\stm32f1xx_hal_flash_ex.o"
+"calc_02\stm32f1xx_hal_exti.o"
+"calc_02\system_stm32f1xx.o"
+--strict --scatter "Calc_02\Calc_02.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Calc_02.map" -o Calc_02\Calc_02.axf
